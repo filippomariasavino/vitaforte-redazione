@@ -11,7 +11,7 @@ Per rigenerarlo: allegare l'immagine di riferimento E incollare la scheda. Solo 
 - Vito: RITIRATO il 12/12/2026 (stile non più adatto); riferimento in media/brand/_archivio/vito_riferimento.png. Nuovi personaggi si creano quando servono, con il metodo 1.5-bis.
 - Foto profilo (tutti i social): media/brand/profilo/VF_profilo_filo.jpg (Drive: VF_profilo_filo.png)
 - Banner YouTube: media/brand/profilo/VF_copertina_youtube_filo_2560x1440.jpg (versione v2: volto nella fascia sicura 1546x423)
-- Copertina Facebook: media/brand/profilo/VF_copertina_facebook_filo_1640x624.jpg (versione v2: volto nella fascia visibile da computer)
+- Copertina Facebook: media/brand/profilo/VF_copertina_facebook_filo_1640x624.jpg (versione v3: scritta in alto al centro, libera dalla foto profilo sia da telefono sia da computer)
 - Immagine di partenza delle copertine: Drive 01_Immagini/VF_copertina_filo_arte.png
 - Simboli del brand per la sigla: Drive 01_Immagini/VF_porta_aperta.png e VF_porta_chiusa.png
 - In Google Flow: solo il personaggio FILO (da cartapesta b).
