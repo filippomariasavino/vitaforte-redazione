@@ -1,15 +1,29 @@
-# Personaggi e stile video di VITAFORTE (dal 10/12/2026, in prova)
+# Personaggi di VITAFORTE (regola 1.5-bis, VF_Istruzioni v1.10 del 12/12/2026)
 
-## Stile video: collage editoriale di carta (scheda v2)
+Principio: il brand e lo stesso VOLTO di carta e lo stesso MONDO (collage di carta, colori opachi, campagna inglese).
+I vestiti possono cambiare (panciotto, bretelle, coppola): chi guarda deve ritrovare uno schema familiare, non una divisa.
+Ogni personaggio ha: questa scheda scritta + un'immagine di riferimento nel kit + una copia salvata in Google Flow > Personaggi (progetto VF_prove_stile).
+Per rigenerarlo: allegare l'immagine di riferimento E incollare la scheda. Solo la scheda da un risultato simile, non identico.
 
-STYLE: editorial paper collage stop-motion, like a modern culture magazine. Layered cut and torn paper, visible paper grain, matte opaque colors: cream, black, muted terracotta. Background: fragments of old black-and-white engravings and vintage newsprint, chosen for the topic; any text on them blurred and unreadable. Keep the upper third of the frame calm: plain cream paper. Slightly jerky stop-motion, lively but sober. Soft even daylight. Steady, slow camera. No readable text, no logos, no real people. Vertical 9:16. Silent.
+## FILO, il protagonista (dal 12/12/2026)
 
-## VITO, il protagonista (scheda canonica)
+Nome: Filo (da Filippo e dal "filo" da tagliare). Ispirato all'utente ma non riconoscibile: niente foto reali, solo questa descrizione.
+Immagine di riferimento: media/brand/filo_riferimento.jpg (Drive: 01_Immagini/VF_protagonista_v1.png). Variante vestiti: media/brand/filo_variante_bretelle.jpg.
 
-CHARACTER — VITAFORTE PROTAGONIST. A handmade jointed paper puppet of a young man, about 27 years old, slim build, natural adult proportions, head slightly large for the body like a puppet. Construction: layered matte cut paper with visible paper grain; small round brass split-pin fasteners visible at shoulders, elbows, wrists and knees. Face: oval, clean-shaven, warm light skin tone, lively curious dark eyes, thick dark eyebrows, a confident and slightly ironic closed-mouth half smile. Hair: thick dark brown wavy hair, swept up and to the side, a bit tousled. Signature: thin round black-rimmed glasses, always. Clothes: plain cream crew-neck t-shirt; open terracotta (rust orange) work overshirt with two chest pockets, brass buttons, sleeves rolled to the forearm; slim charcoal grey jeans with small cuffs at the ankle; clean white low sneakers. Prop: a small black notebook, usually tucked under his right arm. Default pose: standing upright and relaxed, left hand in trouser pocket, head slightly tilted as if he just had an idea. Mood: curious, sharp, friendly, never tired or sad. ALWAYS: glasses, terracotta overshirt, cream t-shirt, notebook. NEVER: beard or stubble, wrinkles, hats, logos, readable text, other colors on his clothes. Full body, front view, plain cream paper background.
+Scheda (da incollare identica):
 
-Salvato in Google Flow > Personaggi come "VITO" (progetto VF_prove_stile).
+CHARACTER - FILO, VITAFORTE PROTAGONIST. A handmade jointed paper puppet of a slim, tall, long-limbed man in his early thirties, head slightly large for the body like a puppet. Construction: layered matte cut paper with visible paper grain; small round brass split-pin fasteners visible at shoulders, elbows, wrists and knees. Face: completely shaved bald head, a neat dark brown moustache, clean-shaven chin and cheeks, dark brown eyes, thick dark eyebrows, a calm confident closed-mouth smile under the moustache (no teeth visible), a tiny gold hoop earring in his left ear. Default clothes, English countryside traditional style in muted opaque colors: a waxed olive-green country jacket with brown corduroy collar and brass studs (no logos), a muted green-and-brown checked shirt, a brown tweed waistcoat, dark brown trousers with small cuffs, brown leather brogues. Allowed variations: dark brown braces instead of the waistcoat, a brown tweed flat cap, jacket open or closed. Default pose: standing upright and relaxed, arms crossed, confident and friendly. ALWAYS: bald head, moustache, closed-mouth smile, earring, slim tall figure, muted greens and browns. NEVER: glasses, beard, stubble, wrinkles, open mouth with teeth as default expression, logos, readable text, bright colors. Full body, front view, plain cream paper background.
 
-## Il saggio (secondo personaggio, compare a volte)
+## VITO, personaggio secondario (dal 10/12/2026)
 
-An older jointed paper puppet man in a grey checked suit, black tie and black bowler hat, short white beard, calm and kind. Nome da decidere.
+Immagine di riferimento: media/brand/vito_riferimento.png. Salvato in Flow > Personaggi come VITO.
+
+CHARACTER - VITO. A handmade jointed paper puppet of a young man, about 27 years old, slim build, head slightly large for the body. Layered matte cut paper, visible paper grain, small round brass split-pin fasteners at shoulders, elbows, wrists and knees. Face: oval, clean-shaven, warm light skin tone, lively curious dark eyes, thick dark eyebrows, slightly ironic closed-mouth half smile. Hair: thick dark brown wavy hair, swept up and to the side. Signature: thin round black-rimmed glasses. Clothes: plain cream t-shirt; open terracotta work overshirt with two chest pockets and brass buttons, sleeves rolled; slim charcoal grey jeans with small cuffs; white low sneakers. Prop: small black notebook. NEVER: beard, hats, logos, readable text.
+
+## Il saggio (compare a volte, nome da decidere)
+
+An older jointed paper puppet man in a grey checked suit, black tie and black bowler hat, short white beard, calm and kind.
+
+## Stile video (scheda v2, in prova dal 10/12/2026)
+
+STYLE: editorial paper collage stop-motion, like a modern culture magazine. Layered cut and torn paper, visible paper grain, matte opaque colors: cream, black, muted terracotta, olive green, brown. Background: fragments of old black-and-white engravings and vintage newsprint, chosen for the topic, any text on them blurred and unreadable. Keep the upper third of the frame calm: plain cream paper. Gentle, unhurried stop-motion; calm pace; no fast cuts. Soft even daylight. Steady, slow camera. No readable text, no logos, no real people. Vertical 9:16. Silent.
