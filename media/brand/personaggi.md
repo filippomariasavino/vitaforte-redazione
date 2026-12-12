@@ -5,6 +5,17 @@ I vestiti possono cambiare (panciotto, bretelle, coppola): chi guarda deve ritro
 Ogni personaggio ha: questa scheda scritta + un'immagine di riferimento nel kit + una copia salvata in Google Flow > Personaggi (progetto VF_prove_stile).
 Per rigenerarlo: allegare l'immagine di riferimento E incollare la scheda. Solo la scheda da un risultato simile, non identico.
 
+
+## FILE UFFICIALI (aggiornato il 12/12/2026: usare SOLO questi; le prove sono in media/brand/_archivio e su Drive in 01_Immagini/_archivio_prove)
+- Filo, riferimento per Flow e Nano Banana: media/brand/filo_riferimento.jpg (= Drive 01_Immagini/VF_filo_cartapesta_b.png)
+- Vito, riferimento: media/brand/vito_riferimento.png
+- Foto profilo (tutti i social): media/brand/profilo/VF_profilo_filo.jpg (Drive: VF_profilo_filo.png)
+- Banner YouTube: media/brand/profilo/VF_copertina_youtube_filo_2560x1440.jpg (versione v2: volto nella fascia sicura 1546x423)
+- Copertina Facebook: media/brand/profilo/VF_copertina_facebook_filo_1640x624.jpg (versione v2: volto nella fascia visibile da computer)
+- Immagine di partenza delle copertine: Drive 01_Immagini/VF_copertina_filo_arte.png
+- Simboli del brand per la sigla: Drive 01_Immagini/VF_porta_aperta.png e VF_porta_chiusa.png
+- In Google Flow: personaggio FILO (da cartapesta b) e Vito; le altre prove di personaggio si eliminano.
+
 ## REGOLE DI MATERIALE (obbligatorie in ogni prompt video, dal 12/12/2026; versione 2: via di mezzo, burattino di carta con volume costante e movimento fluido)
 
 Blocco da incollare sempre, subito dopo lo stile:
