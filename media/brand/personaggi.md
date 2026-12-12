@@ -5,7 +5,17 @@ I vestiti possono cambiare (panciotto, bretelle, coppola): chi guarda deve ritro
 Ogni personaggio ha: questa scheda scritta + un'immagine di riferimento nel kit + una copia salvata in Google Flow > Personaggi (progetto VF_prove_stile).
 Per rigenerarlo: allegare l'immagine di riferimento E incollare la scheda. Solo la scheda da un risultato simile, non identico.
 
+## REGOLE DI MATERIALE (obbligatorie in ogni prompt video, dal 12/12/2026)
+
+Blocco da incollare sempre, subito dopo lo stile:
+
+MATERIAL RULES: everything in the scene, including every character, is made of flat matte cut paper and card. Characters are flat cut-out paper puppets: paper face, paper hands with simple flat fingers, paper clothes with printed or cut folds, visible small brass split-pin joints at shoulders, elbows, wrists, hips and knees. They move only like cut-out stop-motion puppets: limbs rotate at the joints, slightly jerky, no smooth human motion. NEVER realistic human skin, realistic hands, realistic fabric, real human body proportions, 3D rendering or photorealism; never a paper mask on a real body.
+
+Controllo: Claude guarda ogni clip prima del montaggio (fotogrammi ingranditi) e scarta quelle in cui il personaggio diventa realistico; si rigenera solo quella clip.
+
 ## FILO, il protagonista (dal 12/12/2026)
+
+Carattere: simpatico, propositivo, curioso; dialoga, a volte critico. Oggetto frequente (non obbligatorio): un piccolo libro con la copertina di cuoio marrone.
 
 Nome: Filo (da Filippo e dal "filo" da tagliare). Ispirato all'utente ma non riconoscibile: niente foto reali, solo questa descrizione.
 Immagine di riferimento: media/brand/filo_riferimento.jpg (Drive: 01_Immagini/VF_protagonista_v1.png). Variante vestiti: media/brand/filo_variante_bretelle.jpg.
