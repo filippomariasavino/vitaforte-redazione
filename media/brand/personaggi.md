@@ -13,16 +13,17 @@ MATERIAL RULES: everything in the scene, including every character, is handcraft
 
 Controllo: Claude guarda ogni clip prima del montaggio (fotogrammi ingranditi) e scarta quelle in cui il personaggio diventa realistico; si rigenera solo quella clip.
 
-## FILO, il protagonista (dal 12/12/2026)
+## FILO, il protagonista (dal 12/12/2026; versione cartapesta dal 12/12/2026, ore 11:20)
 
-Carattere: simpatico, propositivo, curioso; dialoga, a volte critico. Oggetto frequente (non obbligatorio): un piccolo libro con la copertina di cuoio marrone.
+Nome: Filo (da Filippo e dal "filo" da tagliare). Ispirato all'utente ma non riconoscibile: niente foto reali.
+Carattere: simpatico, propositivo, curioso; dialoga, a volte critico. Oggetto frequente: un piccolo libro di cuoio marrone.
+Materiale: CARTAPESTA (scelta dell'utente): volto e corpo modellati, lisci e opachi, con volume vero e costante; vestiti di carta/cartapesta. Mai umano.
+Immagine di riferimento: media/brand/filo_riferimento.jpg (Drive: 01_Immagini/VF_filo_cartapesta_a.png). In Flow: Personaggi > FILO, creato da questa immagine.
+Metodo (scelta dell'utente): in ogni video si aggancia FILO con il + e si incolla il blocco FILO LOCK qui sotto, sempre identico.
 
-Nome: Filo (da Filippo e dal "filo" da tagliare). Ispirato all'utente ma non riconoscibile: niente foto reali, solo questa descrizione.
-Immagine di riferimento: media/brand/filo_riferimento.jpg (Drive: 01_Immagini/VF_protagonista_v1.png). Variante vestiti: media/brand/filo_variante_bretelle.jpg.
+FILO LOCK (blocco fisso, da incollare identico in ogni prompt video):
 
-Scheda (da incollare identica):
-
-CHARACTER - FILO, VITAFORTE PROTAGONIST. A handmade jointed paper puppet of a slim, tall, long-limbed man in his early thirties, head slightly large for the body like a puppet. Construction: layered matte cut paper with visible paper grain; small round brass split-pin fasteners visible at shoulders, elbows, wrists and knees. Face: completely shaved bald head, a neat dark brown moustache, clean-shaven chin and cheeks, dark brown eyes, thick dark eyebrows, a calm confident closed-mouth smile under the moustache (no teeth visible), a tiny gold hoop earring in each ear. Default clothes, English countryside traditional style in muted opaque colors: a waxed olive-green country jacket with brown corduroy collar and brass studs (no logos), a muted green-and-brown checked shirt, a brown tweed waistcoat, dark brown trousers with small cuffs, brown leather brogues. Allowed variations: dark brown braces instead of the waistcoat, a brown tweed flat cap, jacket open or closed. Default pose: standing upright and relaxed, arms crossed, confident and friendly. ALWAYS: bald head, moustache, closed-mouth smile, a small gold hoop earring in each ear, slim tall figure, muted greens and browns. NEVER: glasses, beard, stubble, wrinkles, open mouth with teeth as default expression, logos, readable text, bright colors. Full body, front view, plain cream paper background.
+FILO LOCK: Filo must match the saved character exactly in every shot. He is a handmade papier-mache puppet with smooth, matte, sculpted 3D volume, consistent from every angle. A slim, tall, long-limbed man about 30 years old with a smooth youthful face. Completely bald, perfectly smooth head with NO hair at all on top, sides or back. A neat dark brown moustache; clean-shaven chin and cheeks; no beard. Dark brown eyes, thick dark eyebrows, a calm confident closed-mouth smile under the moustache. A small gold hoop earring in each ear. Clothes: waxed olive-green country jacket with brown corduroy collar, green-and-brown checked shirt, brown tweed waistcoat (or dark brown braces), dark brown trousers, brown brogues. NEVER: hair, grey hair, an old man, wrinkles, glasses, beard, stubble, realistic human skin, realistic hands, realistic fabric, photorealism, a puppet face on a real body.
 
 ## VITO, personaggio secondario (dal 10/12/2026)
 
