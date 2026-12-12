@@ -8,13 +8,13 @@ Per rigenerarlo: allegare l'immagine di riferimento E incollare la scheda. Solo 
 
 ## FILE UFFICIALI (aggiornato il 12/12/2026: usare SOLO questi; le prove sono in media/brand/_archivio e su Drive in 01_Immagini/_archivio_prove)
 - Filo, riferimento per Flow e Nano Banana: media/brand/filo_riferimento.jpg (= Drive 01_Immagini/VF_filo_cartapesta_b.png)
-- Vito, riferimento: media/brand/vito_riferimento.png
+- Vito: RITIRATO il 12/12/2026 (stile non più adatto); riferimento in media/brand/_archivio/vito_riferimento.png. Nuovi personaggi si creano quando servono, con il metodo 1.5-bis.
 - Foto profilo (tutti i social): media/brand/profilo/VF_profilo_filo.jpg (Drive: VF_profilo_filo.png)
 - Banner YouTube: media/brand/profilo/VF_copertina_youtube_filo_2560x1440.jpg (versione v2: volto nella fascia sicura 1546x423)
 - Copertina Facebook: media/brand/profilo/VF_copertina_facebook_filo_1640x624.jpg (versione v2: volto nella fascia visibile da computer)
 - Immagine di partenza delle copertine: Drive 01_Immagini/VF_copertina_filo_arte.png
 - Simboli del brand per la sigla: Drive 01_Immagini/VF_porta_aperta.png e VF_porta_chiusa.png
-- In Google Flow: personaggio FILO (da cartapesta b) e Vito; le altre prove di personaggio si eliminano.
+- In Google Flow: solo il personaggio FILO (da cartapesta b).
 
 ## REGOLE DI MATERIALE (obbligatorie in ogni prompt video, dal 12/12/2026; versione 2: via di mezzo, burattino di carta con volume costante e movimento fluido)
 
@@ -36,7 +36,7 @@ FILO LOCK (blocco fisso, da incollare identico in ogni prompt video):
 
 FILO LOCK: Filo must match the saved character exactly in every shot. He is a handmade papier-mache puppet with smooth, matte, sculpted 3D volume, consistent from every angle. A slim, tall, long-limbed man about 30 years old with a smooth youthful face. Completely bald, perfectly smooth head with NO hair at all on top, sides or back. A neat dark brown moustache; clean-shaven chin and cheeks; no beard. Dark brown eyes, thick dark eyebrows, a calm confident closed-mouth smile under the moustache. A small gold hoop earring in each ear. Clothes: waxed olive-green country jacket with brown corduroy collar, green-and-brown checked shirt, brown tweed waistcoat (or dark brown braces), dark brown trousers, brown brogues. NEVER: hair, grey hair, an old man, wrinkles, glasses, beard, stubble, realistic human skin, realistic hands, realistic fabric, photorealism, a puppet face on a real body.
 
-## VITO, personaggio secondario (dal 10/12/2026)
+## VITO (RITIRATO il 12/12/2026: scheda tenuta solo come storico)
 
 Immagine di riferimento: media/brand/vito_riferimento.png. Salvato in Flow > Personaggi come VITO.
 
