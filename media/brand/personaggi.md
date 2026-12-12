@@ -18,7 +18,7 @@ Controllo: Claude guarda ogni clip prima del montaggio (fotogrammi ingranditi) e
 Nome: Filo (da Filippo e dal "filo" da tagliare). Ispirato all'utente ma non riconoscibile: niente foto reali.
 Carattere: simpatico, propositivo, curioso; dialoga, a volte critico. Oggetto frequente: un piccolo libro di cuoio marrone.
 Materiale: CARTAPESTA (scelta dell'utente): volto e corpo modellati, lisci e opachi, con volume vero e costante; vestiti di carta/cartapesta. Mai umano.
-Immagine di riferimento: media/brand/filo_riferimento.jpg (Drive: 01_Immagini/VF_filo_cartapesta_a.png). In Flow: Personaggi > FILO, creato da questa immagine.
+Immagine di riferimento: media/brand/filo_riferimento.jpg (Drive: 01_Immagini/VF_filo_cartapesta_b.png, scelta dall utente). In Flow: Personaggi > FILO, creato da questa immagine.
 Metodo (scelta dell'utente): in ogni video si aggancia FILO con il + e si incolla il blocco FILO LOCK qui sotto, sempre identico.
 
 FILO LOCK (blocco fisso, da incollare identico in ogni prompt video):
