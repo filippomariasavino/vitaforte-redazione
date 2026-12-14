@@ -24,17 +24,31 @@ MATERIAL RULES: everything in the scene, including every character, is handcraft
 
 Controllo: Claude guarda ogni clip prima del montaggio (fotogrammi ingranditi) e scarta quelle in cui il personaggio diventa realistico; si rigenera solo quella clip.
 
-## FILO, il protagonista (dal 12/12/2026; versione cartapesta dal 12/12/2026, ore 11:20)
+## FILO, il protagonista (dal 12/12/2026; versione cartapesta dal 12/12/2026, ore 11:20; scheda completa v2 del 14/12/2026)
 
 Nome: Filo (da Filippo e dal "filo" da tagliare). Ispirato all'utente ma non riconoscibile: niente foto reali.
-Carattere: simpatico, propositivo, curioso; dialoga, a volte critico. Oggetto frequente: un piccolo libro di cuoio marrone.
+Carattere: simpatico, propositivo, curioso; dialoga, a volte critico.
 Materiale: CARTAPESTA (scelta dell'utente): volto e corpo modellati, lisci e opachi, con volume vero e costante; vestiti di carta/cartapesta. Mai umano.
-Immagine di riferimento: media/brand/filo_riferimento.jpg (Drive: 01_Immagini/VF_filo_cartapesta_b.png, scelta dall utente). In Flow: Personaggi > FILO, creato da questa immagine.
-Metodo (scelta dell'utente): in ogni video si aggancia FILO con il + e si incolla il blocco FILO LOCK qui sotto, sempre identico.
+Immagine di riferimento: media/brand/filo_riferimento.jpg (Drive: 01_Immagini/VF_filo_cartapesta_b.png, scelta dall'utente). In Flow: Personaggi > FILO, creato da questa immagine.
+Metodo (scelta dell'utente): in ogni video si aggancia FILO con il + e si incolla il blocco FILO LOCK qui sotto, sempre identico. In Flow si salva SOLO l'immagine: tutto il testo sta qui.
 
-FILO LOCK (blocco fisso, da incollare identico in ogni prompt video):
+### Scheda di Filo, punto per punto (v2, 14/12/2026)
+- Corpo: magro, alto, gambe e braccia lunghe, circa 30 anni, proporzioni adulte, testa un po' grande come un burattino. Due braccia, due mani, cinque dita di carta per mano.
+- Testa: completamente calvo, liscia, nessun capello. Viso liscio e giovane, colore della cartapesta dipinta (chiaro e caldo, opaco).
+- Viso: sopracciglia scure e folte, occhi castano scuro, naso dritto, baffi castano scuro curati, mento e guance rasati. A riposo: sorriso calmo a bocca chiusa sotto i baffi.
+- Orecchini: UN piccolo cerchio d'oro per orecchio, sempre tutti e due (due in totale).
+- Vestito (UNO per video, scelto da Claude nello storyboard e scritto identico in ogni scena; base = quello dell'immagine): giacca cerata verde oliva con colletto di velluto a coste marrone, tasche a pattina e bottoni d'ottone; camicia a quadri verde e marrone; panciotto di tweed marrone (variante: bretelle marrone scuro al posto del panciotto); pantaloni marrone scuro; scarpe brogue marroni. Niente cappello, sciarpa, borsa, occhiali o altri accessori se la scena non li nomina (la coppola si usa solo se scritta nello storyboard).
+- Oggetto: UN SOLO piccolo libro di cuoio marrone, sempre nella mano SINISTRA, tenuto lungo il fianco come nell'immagine. Non lo posa, non lo passa all'altra mano, non ne compare un secondo. La mano DESTRA è libera e fa tutti i gesti.
 
-FILO LOCK: Filo must match the saved character exactly in every shot. He is a handmade papier-mache puppet with smooth, matte, sculpted 3D volume, consistent from every angle. A slim, tall, long-limbed man about 30 years old with a smooth youthful face. Completely bald, perfectly smooth head with NO hair at all on top, sides or back. A neat dark brown moustache; clean-shaven chin and cheeks; no beard. Dark brown eyes, thick dark eyebrows, a calm confident closed-mouth smile under the moustache. A small gold hoop earring in each ear. Clothes: waxed olive-green country jacket with brown corduroy collar, green-and-brown checked shirt, brown tweed waistcoat (or dark brown braces), dark brown trousers, brown brogues. NEVER: hair, grey hair, an old man, wrinkles, glasses, beard, stubble, realistic human skin, realistic hands, realistic fabric, photorealism, a puppet face on a real body.
+### Regole di scrittura dei prompt con Filo (Claude, 14/12/2026)
+1. Nelle descrizioni delle scene non si nominano gli oggetti e i vestiti che sono già nell'immagine di riferimento (sono già nel FILO LOCK): nominarli di nuovo fa doppioni (L-44: due quaderni in C03).
+2. Il vestito del video si sceglie una volta nello storyboard (panciotto o bretelle) e si scrive identico in ogni scena; niente "oppure" dentro il prompt.
+3. Un oggetto nuovo in una scena si scrive con quanti sono e in che mano, e la stessa frase si ripete identica in ogni scena dove c'è.
+4. Controllo di Claude su ogni clip prima del montaggio: calvo, baffi, due orecchini, un solo libro nella mano sinistra, stesso vestito in tutte le clip, cinque dita, cartapesta. Si rigenera solo la clip sbagliata.
+
+FILO LOCK (blocco fisso, v2 del 14/12/2026, da incollare identico in ogni prompt video; nel blocco va scritto il vestito scelto: WAISTCOAT oppure BRACES):
+
+FILO LOCK: Filo must match the saved character exactly in every shot and stay identical in every scene of this video. MATERIAL: a handmade papier-mache puppet with smooth, matte, sculpted 3D volume, consistent from every angle; never flat, never human. BODY: slim, tall, long-limbed man about 30 years old, adult proportions, head slightly large like a puppet; exactly two arms and two hands, five simple paper fingers on each hand. HEAD: completely bald, perfectly smooth head with NO hair at all on top, sides or back; smooth youthful face in warm light matte painted papier-mache. FACE: thick dark eyebrows, dark brown eyes, straight nose, a neat dark brown moustache, clean-shaven chin and cheeks, a calm confident closed-mouth smile at rest. EARRINGS: exactly one small gold hoop earring in each ear, always both. OUTFIT (the same in every scene, nothing added or removed): waxed olive-green country jacket with brown corduroy collar, flap pockets and brass buttons; green-and-brown checked shirt; [WAISTCOAT: brown tweed waistcoat | BRACES: dark brown braces, no waistcoat]; dark brown trousers; brown brogues; no hat, scarf, bag or glasses. PROP: exactly ONE small brown leather book, always in his LEFT hand, held against his side as in the saved character image; he never puts it down or moves it to the other hand, and there is never a second book or notebook anywhere. His RIGHT hand is free and makes all the gestures. NEVER: hair, grey hair, an old man, wrinkles, beard, stubble, glasses, two books, a notebook under the arm, objects that appear, disappear, multiply or change hands between scenes, extra arms, hands or fingers, a missing earring, a change of clothes, realistic human skin, realistic hands, realistic fabric, photorealism, a puppet face on a real body.
 
 ## VITO (RITIRATO il 12/12/2026: scheda tenuta solo come storico)
 
