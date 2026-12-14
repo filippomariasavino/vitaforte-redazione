@@ -60,6 +60,18 @@ CHARACTER - VITO. A handmade jointed paper puppet of a young man, about 27 years
 
 An older jointed paper puppet man in a grey checked suit, black tie and black bowler hat, short white beard, calm and kind.
 
+## IL MONDO DI FILO (sfondo, approvato dall'utente il 14/12/2026)
+
+Idea dell'utente: i frammenti di giornale e di incisioni dietro Filo sono il modo di creare le ambientazioni: spunti qua e là, coerenti con il tema del video. Niente lampi né frammenti che si muovono.
+Due strati:
+1. MONDO FISSO, uguale in ogni clip e in ogni video: campagna inglese di carta, verde oliva, marrone e crema, luce di giorno morbida, terzo alto calmo (carta crema liscia) per i sottotitoli.
+2. FRAMMENTI DEL TEMA: 2-3 per scena, scelti da Claude nello storyboard e scritti per nome (per esempio "an engraved traffic light, an engraved pocket watch"); fermi, nella fascia centrale dietro Filo. Solo incisioni e illustrazioni d'epoca: mai foto, mai titoli leggibili, mai volti di persone vere (regola 0.7).
+Controllo di Claude su ogni clip: mondo uguale, frammenti fermi e giusti, nessun testo leggibile, sfondo mai più forte di Filo.
+
+WORLD LOCK (blocco fisso, da incollare dopo il FILO LOCK; Claude sostituisce solo la parte tra parentesi quadre, scena per scena):
+
+WORLD LOCK: the same paper world in every scene of this video: a handmade paper-collage English countryside in matte olive green, brown and cream, soft even daylight; the upper third of the frame is plain, calm cream paper. In the middle band behind Filo only, a few still fragments of old black-and-white engravings and vintage newsprint are cut and pasted into the landscape, showing: [2-3 THEME FRAGMENTS FOR THIS SCENE]. The fragments stay still: they never move, flicker, multiply or change during the shot. Any text on them is blurred and unreadable. Engraved illustrations only: never photographs, realistic faces, real people, logos or readable headlines. The background is always quieter than Filo: Filo is the clearest element in the frame.
+
 ## Stile video (scheda v2, in prova dal 10/12/2026)
 
 STYLE: editorial paper collage stop-motion, like a modern culture magazine. Layered cut and torn paper, visible paper grain, matte opaque colors: cream, black, muted terracotta, olive green, brown. Background: fragments of old black-and-white engravings and vintage newsprint, chosen for the topic, any text on them blurred and unreadable. Keep the upper third of the frame calm: plain cream paper. Gentle, unhurried stop-motion; calm pace; no fast cuts. Soft even daylight. Steady, slow camera. No readable text, no logos, no real people. Vertical 9:16. Silent.
