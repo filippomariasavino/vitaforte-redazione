@@ -1,5 +1,23 @@
 # VITAFORTE – Voce narrante
 
+## Regie in uso dal 16/12/2026 (stessa voce, Iapetus)
+
+**SFERZANTE, per i ragionamenti (C05, video di riferimento, regola 1.8-bis):**
+
+```
+Di' questo testo in italiano con sarcasmo asciutto e ritmo svelto, come una conversazione tra amici intelligenti, mai da audiolibro: punge sulle battute, canzonatorio e incredulo su <LA DOMANDA IRONICA>, fermo e semplice sulle definizioni e sul finale. Pronuncia esattamente le parole scritte. Testo:
+```
+
+**COMPLICE, per i racconti (C04):**
+
+```
+Leggi in italiano a ritmo veloce e scorrevole, come la voce di un buon reel: frasi legate tra loro, pause brevissime. Tono caldo e complice, come chi racconta una storia vera a un amico, con un sorriso appena accennato nella voce; naturale, mai teatrale. Solo una piccola pausa prima di '<PAROLA FINALE>'. Testo:
+```
+
+Generarne almeno 3 e controllarle con la trascrizione: alcune sbagliano parole o tagliano l'ultima frase.
+
+## Storico
+
 Standard approvato da Filippo il 01/12/2026 (regola 1.4, VF_Istruzioni v1.8).
 Sostituisce la versione del 27/11/2026 (Iapetus frase per frase, "veloce da reel").
 
