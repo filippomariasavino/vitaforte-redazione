@@ -15,3 +15,8 @@
 - `monta_c05.py`: come monta_c04.py, più zoom e taglio dall'alto per ogni pezzo (per escludere mani o libri sbagliati) e riempimento in alto con la prima riga sfumata.
 - Audio: voce a -16 LUFS, musica a -30, più forte nella pausa centrale, più bassa sull'ultima frase; insieme a -14 LUFS.
 - TikTok: stesso video con la copertina negli ultimi 0,6 secondi, da scegliere come fotogramma di copertina.
+
+## C05b (17/12/2026): MODELLO ATTUALE
+
+- `monta_c05b.py` + `testi_c05b.py`: dieci scene con Filo sempre presente; labiale allineato alla nostra voce nelle scene parlate (apertura, febbre, chiusura). Caricare una scena alla volta: la memoria non basta per tutte.
+- TikTok: copertina negli ultimi 0,6 secondi (fotogramma a 49,6 s).

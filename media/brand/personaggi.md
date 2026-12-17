@@ -68,7 +68,22 @@ Due strati:
 2. FRAMMENTI DEL TEMA: 2-3 per scena, scelti da Claude nello storyboard e scritti per nome (per esempio "an engraved traffic light, an engraved pocket watch"); fermi, nella fascia centrale dietro Filo. Solo incisioni e illustrazioni d'epoca: mai foto, mai titoli leggibili, mai volti di persone vere (regola 0.7).
 Controllo di Claude su ogni clip: mondo uguale, frammenti fermi e giusti, nessun testo leggibile, sfondo mai più forte di Filo.
 
-WORLD LOCK (blocco fisso, da incollare dopo il FILO LOCK; Claude sostituisce solo la parte tra parentesi quadre, scena per scena):
+## MONDO DI FILO v2 (17/12/2026, approvato con C05b; vale questo, il WORLD LOCK più sotto è superato)
+
+Un diorama tridimensionale di cartone dipinto ad acquerello, colori opachi. Filo è SEMPRE in scena e tocca o indica un oggetto del tema. Le immagini del tema sono sagome di cartone INTERE appoggiate nel set, mai trasparenti né mezze dentro e mezze fuori. Persone, vestiti e oggetti di OGGI; le figure antiche solo se il testo le nomina. Niente pendolo, niente pagine strappate.
+
+Regole per ogni clip (Flow o chiave):
+1. Si parte da un'immagine fissa già controllata: libro nella mano sinistra, due orecchini, terzo alto libero.
+2. Una sola azione. Filo non cammina, non si gira di spalle.
+3. Camera bloccata (solo l'apertura può avvicinarsi piano).
+4. Niente figure piccole che si muovono sullo sfondo: si sdoppiano.
+5. Quando il testo cambia idea, cambia scena con un taglio vero.
+6. Dopo ogni clip: controllo automatico delle differenze tra fotogrammi; un picco fuori dai tagli = clip da rifare.
+7. Filo parla in apertura e in chiusura, al massimo un'altra volta in mezzo; l'audio della clip si butta e il labiale si allinea alla nostra voce.
+
+WORLD LOCK v2: A handmade three-dimensional tabletop diorama of painted watercolour cardboard: rolling English countryside hills in matte olive green, brown, cream and soft terracotta, layered cardboard trees and grass, soft even daylight, real depth and soft shadows. The upper third of the frame is plain, calm cream paper sky. Theme elements for this scene: [2-3 THEME ELEMENTS]. They are whole, opaque, flat cardboard cut-outs standing inside the set, drawn in a sober traditional realistic ink line with muted tones, showing people, clothes and objects of TODAY. They stay completely still. Filo stands among them and interacts with them. Never: torn pages, transparent or half-cut drawings, 19th-century couples, pendulums, photographs, readable text, logos, small moving figures in the background. Locked camera.
+
+SUPERATO il 17/12/2026 - WORLD LOCK v1 (blocco fisso, da incollare dopo il FILO LOCK; Claude sostituisce solo la parte tra parentesi quadre, scena per scena):
 
 WORLD LOCK: the same paper world in every scene of this video: a handmade paper-collage English countryside in matte olive green, brown and cream, soft even daylight; the upper third of the frame is plain, calm cream paper. In the middle band behind Filo only, a few still fragments of old black-and-white engravings and vintage newsprint are cut and pasted into the landscape, showing: [2-3 THEME FRAGMENTS FOR THIS SCENE]. The fragments stay still: they never move, flicker, multiply or change during the shot. Any text on them is blurred and unreadable. Engraved illustrations only: never photographs, realistic faces, real people, logos or readable headlines. The background is always quieter than Filo: Filo is the clearest element in the frame.
 
